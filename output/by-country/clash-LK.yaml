@@ -6,20 +6,20 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - vanchip
   type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
+    path: /
     headers:
-      Host: lk-free.crazyhearthacker.store
+      Host: free.nadun.store
 - name: 🇱🇰 LK 02 - vanchip
   type: vless
-  server: 104.18.32.47
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,20 +32,20 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - vanchip
   type: vless
-  server: 104.18.33.45
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /@Mr_crazy_Heart_Hacker
     headers:
-      Host: free.nadun.store
+      Host: lk-free.crazyhearthacker.store
 - name: 🇱🇰 LK 04 - vanchip
   type: vless
-  server: 104.18.30.133
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - vanchip
   type: vless
-  server: 104.18.30.133
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,7 +84,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - vanchip
   type: vless
-  server: 104.18.41.190
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -97,7 +97,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 08 - vanchip
   type: vless
-  server: 8.6.112.86
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -110,7 +110,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 09 - vanchip
   type: vless
-  server: 172.64.146.66
+  server: 188.114.99.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -123,7 +123,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 10 - vanchip
   type: vless
-  server: 104.24.197.20
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -136,7 +136,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 11 - vanchip
   type: vless
-  server: 104.18.32.47
+  server: 172.64.146.66
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -149,7 +149,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 12 - vanchip
   type: vless
-  server: support.zoom.us
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -162,7 +162,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 13 - vanchip
   type: vless
-  server: 104.18.33.45
+  server: 172.67.68.157
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -175,7 +175,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 14 - vanchip
   type: vless
-  server: 104.18.30.133
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -188,7 +188,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 15 - vanchip
   type: vless
-  server: 170.114.46.6
+  server: 104.20.5.134
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -201,7 +201,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 16 - vanchip
   type: vless
-  server: 170.114.46.6
+  server: 104.17.21.111
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -214,7 +214,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 17 - vanchip
   type: vless
-  server: 172.64.150.28
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -227,226 +227,18 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 18 - vanchip
   type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
+    path: /
     headers:
-      Host: lk-free.crazyhearthacker.store
+      Host: free.nadun.store
 - name: 🇱🇰 LK 19 - vanchip
-  type: vless
-  server: 104.16.149.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 20 - vanchip
-  type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 21 - vanchip
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 22 - vanchip
-  type: vless
-  server: 172.64.154.211
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 23 - vanchip
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 24 - vanchip
-  type: vless
-  server: 188.114.99.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 25 - vanchip
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 26 - vanchip
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 27 - vanchip
-  type: vless
-  server: 172.64.150.28
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 28 - vanchip
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 29 - vanchip
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 30 - vanchip
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 31 - vanchip
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 32 - vanchip
-  type: vless
-  server: 172.64.154.211
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 33 - vanchip
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 34 - vanchip
-  type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 35 - vanchip
   type: vless
   server: 170.114.46.6
   port: 8080
@@ -459,9 +251,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 36 - vanchip
+- name: 🇱🇰 LK 20 - vanchip
   type: vless
-  server: 104.24.197.20
+  server: 170.114.46.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -472,9 +264,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 37 - vanchip
+- name: 🇱🇰 LK 21 - vanchip
   type: vless
-  server: 188.114.98.0
+  server: 104.26.13.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -485,9 +277,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 38 - vanchip
+- name: 🇱🇰 LK 22 - vanchip
   type: vless
-  server: 104.16.149.244
+  server: 8.6.112.4
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -498,7 +290,20 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 39 - vanchip
+- name: 🇱🇰 LK 23 - vanchip
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 24 - vanchip
   type: vless
   server: 104.18.37.228
   port: 8080
@@ -511,9 +316,308 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 25 - vanchip
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 26 - vanchip
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 27 - vanchip
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 28 - vanchip
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 29 - vanchip
+  type: vless
+  server: 199.181.197.1
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 30 - vanchip
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 31 - vanchip
+  type: vless
+  server: 104.19.229.21
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 32 - vanchip
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 33 - vanchip
+  type: vless
+  server: 188.114.99.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 34 - vanchip
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 35 - vanchip
+  type: vless
+  server: 185.193.30.94
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 36 - vanchip
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 37 - vanchip
+  type: vless
+  server: 104.16.80.73
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 38 - vanchip
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 39 - vanchip
+  type: vless
+  server: 104.16.118.43
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 40 - vanchip
   type: vless
-  server: Support.zoom.us
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 41 - vanchip
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 42 - vanchip
+  type: vless
+  server: 170.114.45.239
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 43 - vanchip
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 44 - vanchip
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 45 - vanchip
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 46 - vanchip
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 47 - vanchip
+  type: vless
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 48 - vanchip
+  type: vless
+  server: 170.114.46.6
   port: 80
   uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   udp: true
@@ -523,8 +627,281 @@ proxies:
   ws-opts:
     path: /@Mr_crazy_Heart_Hacker
     headers:
-      Host: LK-FREE.crazyhearthacker.store
-- name: 🇱🇰 LK 41 - vanchip
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 49 - vanchip
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 50 - vanchip
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 51 - vanchip
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 52 - vanchip
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 53 - vanchip
+  type: vless
+  server: 170.114.45.6
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 LK 54 - vanchip
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 55 - vanchip
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 56 - vanchip
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 57 - vanchip
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 58 - vanchip
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 59 - vanchip
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 60 - vanchip
+  type: vless
+  server: 104.16.149.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 61 - vanchip
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 62 - vanchip
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 63 - vanchip
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 64 - vanchip
+  type: vless
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 65 - vanchip
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 66 - vanchip
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 67 - vanchip
+  type: vless
+  server: 104.18.21.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 68 - vanchip
+  type: vless
+  server: 104.16.6.70
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 69 - vanchip
+  type: vless
+  server: 104.20.5.134
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 70 - vanchip
   type: vless
   server: 172.64.146.66
   port: 8080
@@ -583,6 +960,35 @@ proxy-groups:
   - 🇱🇰 LK 39 - vanchip
   - 🇱🇰 LK 40 - vanchip
   - 🇱🇰 LK 41 - vanchip
+  - 🇱🇰 LK 42 - vanchip
+  - 🇱🇰 LK 43 - vanchip
+  - 🇱🇰 LK 44 - vanchip
+  - 🇱🇰 LK 45 - vanchip
+  - 🇱🇰 LK 46 - vanchip
+  - 🇱🇰 LK 47 - vanchip
+  - 🇱🇰 LK 48 - vanchip
+  - 🇱🇰 LK 49 - vanchip
+  - 🇱🇰 LK 50 - vanchip
+  - 🇱🇰 LK 51 - vanchip
+  - 🇱🇰 LK 52 - vanchip
+  - 🇱🇰 LK 53 - vanchip
+  - 🇱🇰 LK 54 - vanchip
+  - 🇱🇰 LK 55 - vanchip
+  - 🇱🇰 LK 56 - vanchip
+  - 🇱🇰 LK 57 - vanchip
+  - 🇱🇰 LK 58 - vanchip
+  - 🇱🇰 LK 59 - vanchip
+  - 🇱🇰 LK 60 - vanchip
+  - 🇱🇰 LK 61 - vanchip
+  - 🇱🇰 LK 62 - vanchip
+  - 🇱🇰 LK 63 - vanchip
+  - 🇱🇰 LK 64 - vanchip
+  - 🇱🇰 LK 65 - vanchip
+  - 🇱🇰 LK 66 - vanchip
+  - 🇱🇰 LK 67 - vanchip
+  - 🇱🇰 LK 68 - vanchip
+  - 🇱🇰 LK 69 - vanchip
+  - 🇱🇰 LK 70 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -629,5 +1035,34 @@ proxy-groups:
   - 🇱🇰 LK 39 - vanchip
   - 🇱🇰 LK 40 - vanchip
   - 🇱🇰 LK 41 - vanchip
+  - 🇱🇰 LK 42 - vanchip
+  - 🇱🇰 LK 43 - vanchip
+  - 🇱🇰 LK 44 - vanchip
+  - 🇱🇰 LK 45 - vanchip
+  - 🇱🇰 LK 46 - vanchip
+  - 🇱🇰 LK 47 - vanchip
+  - 🇱🇰 LK 48 - vanchip
+  - 🇱🇰 LK 49 - vanchip
+  - 🇱🇰 LK 50 - vanchip
+  - 🇱🇰 LK 51 - vanchip
+  - 🇱🇰 LK 52 - vanchip
+  - 🇱🇰 LK 53 - vanchip
+  - 🇱🇰 LK 54 - vanchip
+  - 🇱🇰 LK 55 - vanchip
+  - 🇱🇰 LK 56 - vanchip
+  - 🇱🇰 LK 57 - vanchip
+  - 🇱🇰 LK 58 - vanchip
+  - 🇱🇰 LK 59 - vanchip
+  - 🇱🇰 LK 60 - vanchip
+  - 🇱🇰 LK 61 - vanchip
+  - 🇱🇰 LK 62 - vanchip
+  - 🇱🇰 LK 63 - vanchip
+  - 🇱🇰 LK 64 - vanchip
+  - 🇱🇰 LK 65 - vanchip
+  - 🇱🇰 LK 66 - vanchip
+  - 🇱🇰 LK 67 - vanchip
+  - 🇱🇰 LK 68 - vanchip
+  - 🇱🇰 LK 69 - vanchip
+  - 🇱🇰 LK 70 - vanchip
 rules:
 - MATCH,PROXIES
