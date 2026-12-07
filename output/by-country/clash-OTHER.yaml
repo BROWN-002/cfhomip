@@ -6,84 +6,19 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - vanchip
   type: vless
-  server: 188.114.98.0
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 02 - vanchip
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - vanchip
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 04 - vanchip
-  type: vless
-  server: 104.21.52.198
+  server: 162.159.254.3
   port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: gemini.mrparazit.dev
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 05 - vanchip
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 06 - vanchip
-  type: vless
-  server: 104.16.149.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 07 - vanchip
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - vanchip
   type: vless
   server: 172.67.203.93
   port: 443
@@ -97,22 +32,65 @@ proxies:
     path: /
     headers:
       Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 08 - vanchip
+- name: 🌐 其他地区 (Other) 03 - vanchip
   type: vless
-  server: 172.64.146.66
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 104.21.52.198
+  port: 443
+  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 09 - vanchip
+      Host: gemini.mrparazit.dev
+- name: 🌐 其他地区 (Other) 04 - vanchip
   type: vless
-  server: 162.159.254.3
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 05 - vanchip
+  type: vless
+  server: 172.64.155.163
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: 🌐 其他地区 (Other) 06 - vanchip
+  type: vless
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/103.101.153.32:443
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 07 - vanchip
+  type: vless
+  server: 104.16.10.72
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -124,74 +102,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 10 - vanchip
-  type: vless
-  server: 172.64.155.209
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 11 - vanchip
-  type: vless
-  server: 104.20.5.134
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 12 - vanchip
-  type: vless
-  server: 104.26.13.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 13 - vanchip
-  type: vless
-  server: tww.cf.877774.xyz
-  port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tw1.bbusxxxh.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: tw1.bbusxxxh.top
-- name: 🌐 其他地区 (Other) 14 - vanchip
-  type: vless
-  server: chatgpt.com
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -204,13 +114,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - vanchip
   - 🌐 其他地区 (Other) 06 - vanchip
   - 🌐 其他地区 (Other) 07 - vanchip
-  - 🌐 其他地区 (Other) 08 - vanchip
-  - 🌐 其他地区 (Other) 09 - vanchip
-  - 🌐 其他地区 (Other) 10 - vanchip
-  - 🌐 其他地区 (Other) 11 - vanchip
-  - 🌐 其他地区 (Other) 12 - vanchip
-  - 🌐 其他地区 (Other) 13 - vanchip
-  - 🌐 其他地区 (Other) 14 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -223,12 +126,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - vanchip
   - 🌐 其他地区 (Other) 06 - vanchip
   - 🌐 其他地区 (Other) 07 - vanchip
-  - 🌐 其他地区 (Other) 08 - vanchip
-  - 🌐 其他地区 (Other) 09 - vanchip
-  - 🌐 其他地区 (Other) 10 - vanchip
-  - 🌐 其他地区 (Other) 11 - vanchip
-  - 🌐 其他地区 (Other) 12 - vanchip
-  - 🌐 其他地区 (Other) 13 - vanchip
-  - 🌐 其他地区 (Other) 14 - vanchip
 rules:
 - MATCH,PROXIES
