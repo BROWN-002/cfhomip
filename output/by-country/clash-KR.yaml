@@ -6,6 +6,19 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - vanchip
   type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 02 - vanchip
+  type: vless
   server: 151.245.106.49
   port: 2053
   uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
@@ -15,8 +28,72 @@ proxies:
   reality-opts:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
   servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇰🇷 韩国 (South Korea) 02 - vanchip
+  client-fingerprint: edge
+- name: 🇰🇷 韩国 (South Korea) 03 - vanchip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 04 - vanchip
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 05 - vanchip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 06 - vanchip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 07 - vanchip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 08 - vanchip
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -36,6 +113,12 @@ proxy-groups:
   - AUTO
   - 🇰🇷 韩国 (South Korea) 01 - vanchip
   - 🇰🇷 韩国 (South Korea) 02 - vanchip
+  - 🇰🇷 韩国 (South Korea) 03 - vanchip
+  - 🇰🇷 韩国 (South Korea) 04 - vanchip
+  - 🇰🇷 韩国 (South Korea) 05 - vanchip
+  - 🇰🇷 韩国 (South Korea) 06 - vanchip
+  - 🇰🇷 韩国 (South Korea) 07 - vanchip
+  - 🇰🇷 韩国 (South Korea) 08 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -43,5 +126,11 @@ proxy-groups:
   proxies:
   - 🇰🇷 韩国 (South Korea) 01 - vanchip
   - 🇰🇷 韩国 (South Korea) 02 - vanchip
+  - 🇰🇷 韩国 (South Korea) 03 - vanchip
+  - 🇰🇷 韩国 (South Korea) 04 - vanchip
+  - 🇰🇷 韩国 (South Korea) 05 - vanchip
+  - 🇰🇷 韩国 (South Korea) 06 - vanchip
+  - 🇰🇷 韩国 (South Korea) 07 - vanchip
+  - 🇰🇷 韩国 (South Korea) 08 - vanchip
 rules:
 - MATCH,PROXIES
