@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - vanchip",
+        "🇧🇪 BE 02 - vanchip",
+        "🇧🇪 BE 03 - vanchip",
+        "🇧🇪 BE 04 - vanchip",
+        "🇧🇪 BE 05 - vanchip",
+        "🇧🇪 BE 06 - vanchip",
+        "🇧🇪 BE 07 - vanchip",
+        "🇧🇪 BE 08 - vanchip",
+        "🇧🇪 BE 09 - vanchip",
+        "🇧🇪 BE 10 - vanchip",
+        "🇧🇪 BE 11 - vanchip",
+        "🇧🇪 BE 12 - vanchip",
+        "🇧🇪 BE 13 - vanchip",
+        "🇧🇪 BE 14 - vanchip",
+        "🇧🇪 BE 15 - vanchip"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - vanchip",
+        "🇧🇪 BE 02 - vanchip",
+        "🇧🇪 BE 03 - vanchip",
+        "🇧🇪 BE 04 - vanchip",
+        "🇧🇪 BE 05 - vanchip",
+        "🇧🇪 BE 06 - vanchip",
+        "🇧🇪 BE 07 - vanchip",
+        "🇧🇪 BE 08 - vanchip",
+        "🇧🇪 BE 09 - vanchip",
+        "🇧🇪 BE 10 - vanchip",
+        "🇧🇪 BE 11 - vanchip",
+        "🇧🇪 BE 12 - vanchip",
+        "🇧🇪 BE 13 - vanchip",
+        "🇧🇪 BE 14 - vanchip",
+        "🇧🇪 BE 15 - vanchip"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

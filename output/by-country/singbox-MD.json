@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - vanchip"
+        "🇲🇩 MD 01 - vanchip",
+        "🇲🇩 MD 02 - vanchip",
+        "🇲🇩 MD 03 - vanchip",
+        "🇲🇩 MD 04 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - vanchip"
+        "🇲🇩 MD 01 - vanchip",
+        "🇲🇩 MD 02 - vanchip",
+        "🇲🇩 MD 03 - vanchip",
+        "🇲🇩 MD 04 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },

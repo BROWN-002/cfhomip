@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - vanchip",
+        "🇹🇯 TJ 02 - vanchip",
+        "🇹🇯 TJ 03 - vanchip",
+        "🇹🇯 TJ 04 - vanchip",
+        "🇹🇯 TJ 05 - vanchip"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - vanchip",
+        "🇹🇯 TJ 02 - vanchip",
+        "🇹🇯 TJ 03 - vanchip",
+        "🇹🇯 TJ 04 - vanchip",
+        "🇹🇯 TJ 05 - vanchip"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

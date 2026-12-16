@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - vanchip",
+        "🇳🇵 NP 02 - vanchip",
+        "🇳🇵 NP 03 - vanchip",
+        "🇳🇵 NP 04 - vanchip",
+        "🇳🇵 NP 05 - vanchip",
+        "🇳🇵 NP 06 - vanchip",
+        "🇳🇵 NP 07 - vanchip",
+        "🇳🇵 NP 08 - vanchip"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - vanchip",
+        "🇳🇵 NP 02 - vanchip",
+        "🇳🇵 NP 03 - vanchip",
+        "🇳🇵 NP 04 - vanchip",
+        "🇳🇵 NP 05 - vanchip",
+        "🇳🇵 NP 06 - vanchip",
+        "🇳🇵 NP 07 - vanchip",
+        "🇳🇵 NP 08 - vanchip"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
