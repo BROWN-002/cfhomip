@@ -25,10 +25,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - vanchip
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -38,12 +38,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - vanchip
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - vanchip
   type: ss
   server: 136.176.200.9
@@ -52,6 +56,24 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - vanchip
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - vanchip
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - vanchip
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -62,7 +84,95 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - vanchip
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - vanchip
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 10 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 11 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 12 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.6
+- name: 🇹🇼 中国台湾 (Taiwan) 13 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 14 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.6
+- name: 🇹🇼 中国台湾 (Taiwan) 15 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 16 - vanchip
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 17 - vanchip
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -85,6 +195,16 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05 - vanchip
   - 🇹🇼 中国台湾 (Taiwan) 06 - vanchip
   - 🇹🇼 中国台湾 (Taiwan) 07 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 08 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 09 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 10 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 11 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 12 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 13 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 14 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 15 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 16 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 17 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -97,5 +217,15 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05 - vanchip
   - 🇹🇼 中国台湾 (Taiwan) 06 - vanchip
   - 🇹🇼 中国台湾 (Taiwan) 07 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 08 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 09 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 10 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 11 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 12 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 13 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 14 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 15 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 16 - vanchip
+  - 🇹🇼 中国台湾 (Taiwan) 17 - vanchip
 rules:
 - MATCH,PROXIES
