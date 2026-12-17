@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇲 TM 01 - vanchip",
+        "🇹🇲 TM 02 - vanchip",
+        "🇹🇲 TM 03 - vanchip",
+        "🇹🇲 TM 04 - vanchip"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇲 TM 01 - vanchip",
+        "🇹🇲 TM 02 - vanchip",
+        "🇹🇲 TM 03 - vanchip",
+        "🇹🇲 TM 04 - vanchip"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

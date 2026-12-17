@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.6
+  servername: None
 - name: 🇹🇯 TJ 02 - vanchip
   type: vmess
   server: 186.241.190.8
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇯 TJ 03 - vanchip
   type: vmess
   server: 186.241.190.6
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.6
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

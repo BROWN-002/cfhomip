@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - vanchip",
-        "🇨🇴 CO 02 - vanchip",
-        "🇨🇴 CO 03 - vanchip"
+        "🇷🇺 俄罗斯 (Russia) 01 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - vanchip",
-        "🇨🇴 CO 02 - vanchip",
-        "🇨🇴 CO 03 - vanchip"
+        "🇷🇺 俄罗斯 (Russia) 01 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
