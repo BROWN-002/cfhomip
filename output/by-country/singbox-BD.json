@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - vanchip"
+        "🇧🇩 BD 01 - vanchip",
+        "🇧🇩 BD 02 - vanchip",
+        "🇧🇩 BD 03 - vanchip",
+        "🇧🇩 BD 04 - vanchip",
+        "🇧🇩 BD 05 - vanchip",
+        "🇧🇩 BD 06 - vanchip",
+        "🇧🇩 BD 07 - vanchip",
+        "🇧🇩 BD 08 - vanchip",
+        "🇧🇩 BD 09 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - vanchip"
+        "🇧🇩 BD 01 - vanchip",
+        "🇧🇩 BD 02 - vanchip",
+        "🇧🇩 BD 03 - vanchip",
+        "🇧🇩 BD 04 - vanchip",
+        "🇧🇩 BD 05 - vanchip",
+        "🇧🇩 BD 06 - vanchip",
+        "🇧🇩 BD 07 - vanchip",
+        "🇧🇩 BD 08 - vanchip",
+        "🇧🇩 BD 09 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
