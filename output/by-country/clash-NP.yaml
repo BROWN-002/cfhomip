@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 02 - vanchip
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -58,11 +58,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 06 - vanchip
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -82,50 +82,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 08 - vanchip
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 09 - vanchip
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 10 - vanchip
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 11 - vanchip
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 12 - vanchip
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -149,10 +105,6 @@ proxy-groups:
   - 🇳🇵 NP 06 - vanchip
   - 🇳🇵 NP 07 - vanchip
   - 🇳🇵 NP 08 - vanchip
-  - 🇳🇵 NP 09 - vanchip
-  - 🇳🇵 NP 10 - vanchip
-  - 🇳🇵 NP 11 - vanchip
-  - 🇳🇵 NP 12 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -166,9 +118,5 @@ proxy-groups:
   - 🇳🇵 NP 06 - vanchip
   - 🇳🇵 NP 07 - vanchip
   - 🇳🇵 NP 08 - vanchip
-  - 🇳🇵 NP 09 - vanchip
-  - 🇳🇵 NP 10 - vanchip
-  - 🇳🇵 NP 11 - vanchip
-  - 🇳🇵 NP 12 - vanchip
 rules:
 - MATCH,PROXIES
