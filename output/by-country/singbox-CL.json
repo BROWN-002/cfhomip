@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 CL 01 - vanchip"
+        "🇨🇱 CL 01 - vanchip",
+        "🇨🇱 CL 02 - vanchip",
+        "🇨🇱 CL 03 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 CL 01 - vanchip"
+        "🇨🇱 CL 01 - vanchip",
+        "🇨🇱 CL 02 - vanchip",
+        "🇨🇱 CL 03 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
