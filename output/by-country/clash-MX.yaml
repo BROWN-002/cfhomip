@@ -17,7 +17,7 @@ proxies:
   servername: 151.242.20.15
 - name: 🇲🇽 MX 02 - vanchip
   type: ss
-  server: 151.242.20.36
+  server: 151.242.20.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -30,6 +30,24 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇽 MX 04 - vanchip
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 05 - vanchip
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 06 - vanchip
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -49,6 +67,8 @@ proxy-groups:
   - 🇲🇽 MX 02 - vanchip
   - 🇲🇽 MX 03 - vanchip
   - 🇲🇽 MX 04 - vanchip
+  - 🇲🇽 MX 05 - vanchip
+  - 🇲🇽 MX 06 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +78,7 @@ proxy-groups:
   - 🇲🇽 MX 02 - vanchip
   - 🇲🇽 MX 03 - vanchip
   - 🇲🇽 MX 04 - vanchip
+  - 🇲🇽 MX 05 - vanchip
+  - 🇲🇽 MX 06 - vanchip
 rules:
 - MATCH,PROXIES
