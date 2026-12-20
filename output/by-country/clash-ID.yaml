@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - vanchip
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 02 - vanchip
-  type: vmess
   server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,10 +15,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 03 - vanchip
+- name: 🇮🇩 ID 02 - vanchip
   type: vmess
   server: 87.229.48.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 03 - vanchip
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -76,11 +76,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇮🇩 ID 08 - vanchip
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -98,7 +98,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 10 - vanchip
   type: vmess
   server: 87.229.48.6
@@ -109,40 +109,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 11 - vanchip
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 12 - vanchip
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 13 - vanchip
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -158,9 +125,6 @@ proxy-groups:
   - 🇮🇩 ID 08 - vanchip
   - 🇮🇩 ID 09 - vanchip
   - 🇮🇩 ID 10 - vanchip
-  - 🇮🇩 ID 11 - vanchip
-  - 🇮🇩 ID 12 - vanchip
-  - 🇮🇩 ID 13 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -176,8 +140,5 @@ proxy-groups:
   - 🇮🇩 ID 08 - vanchip
   - 🇮🇩 ID 09 - vanchip
   - 🇮🇩 ID 10 - vanchip
-  - 🇮🇩 ID 11 - vanchip
-  - 🇮🇩 ID 12 - vanchip
-  - 🇮🇩 ID 13 - vanchip
 rules:
 - MATCH,PROXIES
