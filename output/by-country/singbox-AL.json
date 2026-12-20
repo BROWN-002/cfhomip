@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - vanchip"
+        "🇦🇱 AL 01 - vanchip",
+        "🇦🇱 AL 02 - vanchip",
+        "🇦🇱 AL 03 - vanchip",
+        "🇦🇱 AL 04 - vanchip",
+        "🇦🇱 AL 05 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - vanchip"
+        "🇦🇱 AL 01 - vanchip",
+        "🇦🇱 AL 02 - vanchip",
+        "🇦🇱 AL 03 - vanchip",
+        "🇦🇱 AL 04 - vanchip",
+        "🇦🇱 AL 05 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
