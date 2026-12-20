@@ -5,34 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - vanchip
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - vanchip
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.12
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - vanchip
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 212.189.119.153
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: a7hyvz.qevdul.ir
 - name: 🇵🇱 PL 04 - vanchip
   type: vless
   server: 144.31.171.1
@@ -64,14 +60,39 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 07 - vanchip
   type: vless
-  server: 78.232.4.205
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - vanchip
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 09 - vanchip
+  type: vless
+  server: 78.232.4.117
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 08 - vanchip
+- name: 🇵🇱 PL 10 - vanchip
+  type: vless
+  server: 78.232.6.168
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 11 - vanchip
   type: vless
   server: 78.232.2.237
   port: 443
@@ -80,16 +101,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 09 - vanchip
+- name: 🇵🇱 PL 12 - vanchip
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 10 - vanchip
+- name: 🇵🇱 PL 13 - vanchip
+  type: vless
+  server: 78.232.4.205
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 14 - vanchip
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 15 - vanchip
   type: vless
   server: 144.31.171.1
   port: 443
@@ -98,23 +137,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 11 - vanchip
+- name: 🇵🇱 PL 16 - vanchip
   type: vless
-  server: 144.31.171.12
+  server: 212.189.119.151
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 12 - vanchip
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 17 - vanchip
+  type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
-- name: 🇵🇱 PL 13 - vanchip
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 18 - vanchip
   type: vmess
   server: 178.95.224.15
   port: 11371
@@ -125,25 +166,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 14 - vanchip
+- name: 🇵🇱 PL 19 - vanchip
   type: vless
-  server: 78.232.4.117
+  server: 144.31.171.1
   port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 15 - vanchip
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 16 - vanchip
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 20 - vanchip
   type: vless
   server: 144.31.171.1
   port: 443
@@ -152,23 +184,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 17 - vanchip
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 18 - vanchip
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 19 - vanchip
+- name: 🇵🇱 PL 21 - vanchip
   type: vless
   server: 78.232.5.178
   port: 443
@@ -177,33 +193,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 20 - vanchip
-  type: vless
-  server: 212.189.119.153
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 21 - vanchip
-  type: vless
-  server: 212.189.119.151
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
 - name: 🇵🇱 PL 22 - vanchip
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 23 - vanchip
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -231,6 +240,7 @@ proxy-groups:
   - 🇵🇱 PL 20 - vanchip
   - 🇵🇱 PL 21 - vanchip
   - 🇵🇱 PL 22 - vanchip
+  - 🇵🇱 PL 23 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -258,5 +268,6 @@ proxy-groups:
   - 🇵🇱 PL 20 - vanchip
   - 🇵🇱 PL 21 - vanchip
   - 🇵🇱 PL 22 - vanchip
+  - 🇵🇱 PL 23 - vanchip
 rules:
 - MATCH,PROXIES
