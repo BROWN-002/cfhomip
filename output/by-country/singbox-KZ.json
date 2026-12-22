@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - vanchip"
+        "🇰🇿 KZ 01 - vanchip",
+        "🇰🇿 KZ 02 - vanchip",
+        "🇰🇿 KZ 03 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - vanchip"
+        "🇰🇿 KZ 01 - vanchip",
+        "🇰🇿 KZ 02 - vanchip",
+        "🇰🇿 KZ 03 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
