@@ -12,6 +12,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇷🇴 RO 02 - vanchip
+  type: vless
+  server: 188.114.99.0
+  port: 8443
+  uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: drzv20e4uihs.pages.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/07902cac71cb/loc-2
+    headers:
+      Host: drzv20e4uihs.pages.dev
+- name: 🇷🇴 RO 03 - vanchip
   type: vmess
   server: 172.111.130.6
   port: 11371
@@ -22,7 +36,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 03 - vanchip
+- name: 🇷🇴 RO 04 - vanchip
   type: vmess
   server: 172.111.130.8
   port: 1270
@@ -41,6 +55,7 @@ proxy-groups:
   - 🇷🇴 RO 01 - vanchip
   - 🇷🇴 RO 02 - vanchip
   - 🇷🇴 RO 03 - vanchip
+  - 🇷🇴 RO 04 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +64,6 @@ proxy-groups:
   - 🇷🇴 RO 01 - vanchip
   - 🇷🇴 RO 02 - vanchip
   - 🇷🇴 RO 03 - vanchip
+  - 🇷🇴 RO 04 - vanchip
 rules:
 - MATCH,PROXIES

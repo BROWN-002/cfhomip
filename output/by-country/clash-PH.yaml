@@ -28,6 +28,17 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 03 - vanchip
   type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.119.143.8
+- name: 🇵🇭 PH 04 - vanchip
+  type: vmess
   server: 217.119.143.10
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,22 +47,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 04 - vanchip
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 05 - vanchip
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,16 +61,27 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 06 - vanchip
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 07 - vanchip
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.119.143.10
+- name: 🇵🇭 PH 08 - vanchip
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -81,17 +92,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 08 - vanchip
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇵🇭 PH 09 - vanchip
   type: vmess
   server: 217.119.143.10
@@ -105,19 +105,19 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 10 - vanchip
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 11 - vanchip
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -129,6 +129,39 @@ proxies:
   type: vmess
   server: 217.119.143.10
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 13 - vanchip
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 14 - vanchip
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇭 PH 15 - vanchip
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -153,6 +186,9 @@ proxy-groups:
   - 🇵🇭 PH 10 - vanchip
   - 🇵🇭 PH 11 - vanchip
   - 🇵🇭 PH 12 - vanchip
+  - 🇵🇭 PH 13 - vanchip
+  - 🇵🇭 PH 14 - vanchip
+  - 🇵🇭 PH 15 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -170,5 +206,8 @@ proxy-groups:
   - 🇵🇭 PH 10 - vanchip
   - 🇵🇭 PH 11 - vanchip
   - 🇵🇭 PH 12 - vanchip
+  - 🇵🇭 PH 13 - vanchip
+  - 🇵🇭 PH 14 - vanchip
+  - 🇵🇭 PH 15 - vanchip
 rules:
 - MATCH,PROXIES
