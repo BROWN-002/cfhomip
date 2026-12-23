@@ -5,8 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - vanchip
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 02 - vanchip
   type: vmess
-  server: 151.242.20.17
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 03 - vanchip
+  type: vmess
+  server: 151.242.20.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,28 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 02 - vanchip
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 03 - vanchip
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇲🇽 MX 04 - vanchip
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 05 - vanchip
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -47,20 +44,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇽 MX 05 - vanchip
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇽 MX 06 - vanchip
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇽 MX 07 - vanchip
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.33
 - name: 🇲🇽 MX 08 - vanchip
   type: vmess
   server: 151.242.20.6
@@ -71,7 +83,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇲🇽 MX 09 - vanchip
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 10 - vanchip
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.33
 proxy-groups:
 - name: PROXIES
   type: select
@@ -85,6 +115,8 @@ proxy-groups:
   - 🇲🇽 MX 06 - vanchip
   - 🇲🇽 MX 07 - vanchip
   - 🇲🇽 MX 08 - vanchip
+  - 🇲🇽 MX 09 - vanchip
+  - 🇲🇽 MX 10 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,5 +130,7 @@ proxy-groups:
   - 🇲🇽 MX 06 - vanchip
   - 🇲🇽 MX 07 - vanchip
   - 🇲🇽 MX 08 - vanchip
+  - 🇲🇽 MX 09 - vanchip
+  - 🇲🇽 MX 10 - vanchip
 rules:
 - MATCH,PROXIES

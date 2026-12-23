@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇲🇩 MD 01 - vanchip",
-        "🇲🇩 MD 02 - vanchip"
+        "🇲🇩 MD 02 - vanchip",
+        "🇲🇩 MD 03 - vanchip",
+        "🇲🇩 MD 04 - vanchip"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇩 MD 01 - vanchip",
-        "🇲🇩 MD 02 - vanchip"
+        "🇲🇩 MD 02 - vanchip",
+        "🇲🇩 MD 03 - vanchip",
+        "🇲🇩 MD 04 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
