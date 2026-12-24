@@ -17,15 +17,15 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 02 - vanchip
   type: vmess
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.141.17
 - name: 🇮🇳 印度 (India) 03 - vanchip
   type: vmess
   server: 155.117.141.17
@@ -47,8 +47,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇳 印度 (India) 05 - vanchip
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇳 印度 (India) 06 - vanchip
+  type: ss
+  server: 155.117.141.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇳 印度 (India) 07 - vanchip
   type: vmess
   server: 155.117.141.15
   port: 11371
@@ -59,7 +77,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 06 - vanchip
+- name: 🇮🇳 印度 (India) 08 - vanchip
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 09 - vanchip
+  type: ss
+  server: 155.117.141.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇳 印度 (India) 10 - vanchip
+  type: vmess
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇳 印度 (India) 11 - vanchip
   type: vless
   server: 178.212.35.198
   port: 443
@@ -71,21 +118,20 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 07 - vanchip
-  type: vless
-  server: in.smrtai.top
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+- name: 🇮🇳 印度 (India) 12 - vanchip
+  type: vmess
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 08 - vanchip
+  servername: xmfhlpy.com
+- name: 🇮🇳 印度 (India) 13 - vanchip
   type: vmess
-  server: 155.117.141.17
+  server: 155.117.141.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -94,62 +140,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 09 - vanchip
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇳 印度 (India) 10 - vanchip
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇳 印度 (India) 11 - vanchip
-  type: vless
-  server: in.smrtai.top
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 12 - vanchip
+- name: 🇮🇳 印度 (India) 14 - vanchip
   type: vmess
   server: 155.117.141.6
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 13 - vanchip
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.141.17
-- name: 🇮🇳 印度 (India) 14 - vanchip
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -159,8 +153,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 15 - vanchip
   type: vmess
-  server: 155.117.141.6
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -170,7 +164,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 16 - vanchip
   type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -192,8 +186,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 18 - vanchip
   type: vmess
-  server: 155.117.141.15
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -203,7 +197,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 19 - vanchip
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -211,10 +205,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇳 印度 (India) 20 - vanchip
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -233,72 +227,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇳 印度 (India) 22 - vanchip
-  type: vless
-  server: 178.212.35.198
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 23 - vanchip
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 24 - vanchip
-  type: ss
-  server: 155.117.141.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇳 印度 (India) 25 - vanchip
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 26 - vanchip
-  type: vless
-  server: 178.212.35.198
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 27 - vanchip
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 28 - vanchip
   type: vmess
   server: 155.117.141.15
   port: 11371
@@ -309,18 +239,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 29 - vanchip
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 30 - vanchip
+- name: 🇮🇳 印度 (India) 23 - vanchip
   type: vmess
   server: 155.117.141.6
   port: 11371
@@ -359,13 +278,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 21 - vanchip
   - 🇮🇳 印度 (India) 22 - vanchip
   - 🇮🇳 印度 (India) 23 - vanchip
-  - 🇮🇳 印度 (India) 24 - vanchip
-  - 🇮🇳 印度 (India) 25 - vanchip
-  - 🇮🇳 印度 (India) 26 - vanchip
-  - 🇮🇳 印度 (India) 27 - vanchip
-  - 🇮🇳 印度 (India) 28 - vanchip
-  - 🇮🇳 印度 (India) 29 - vanchip
-  - 🇮🇳 印度 (India) 30 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -394,12 +306,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 21 - vanchip
   - 🇮🇳 印度 (India) 22 - vanchip
   - 🇮🇳 印度 (India) 23 - vanchip
-  - 🇮🇳 印度 (India) 24 - vanchip
-  - 🇮🇳 印度 (India) 25 - vanchip
-  - 🇮🇳 印度 (India) 26 - vanchip
-  - 🇮🇳 印度 (India) 27 - vanchip
-  - 🇮🇳 印度 (India) 28 - vanchip
-  - 🇮🇳 印度 (India) 29 - vanchip
-  - 🇮🇳 印度 (India) 30 - vanchip
 rules:
 - MATCH,PROXIES
