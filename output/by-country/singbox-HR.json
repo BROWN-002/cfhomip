@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - vanchip",
-        "🇮🇷 IR 02 - vanchip"
+        "🇭🇷 HR 01 - vanchip",
+        "🇭🇷 HR 02 - vanchip",
+        "🇭🇷 HR 03 - vanchip",
+        "🇭🇷 HR 04 - vanchip",
+        "🇭🇷 HR 05 - vanchip"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - vanchip",
-        "🇮🇷 IR 02 - vanchip"
+        "🇭🇷 HR 01 - vanchip",
+        "🇭🇷 HR 02 - vanchip",
+        "🇭🇷 HR 03 - vanchip",
+        "🇭🇷 HR 04 - vanchip",
+        "🇭🇷 HR 05 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },

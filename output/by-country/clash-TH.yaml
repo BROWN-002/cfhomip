@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - vanchip
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,9 +16,22 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 02 - vanchip
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 TH 03 - vanchip
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,23 +39,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 03 - vanchip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
 - name: 🇹🇭 TH 04 - vanchip
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -51,31 +51,33 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇹🇭 TH 05 - vanchip
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 TH 06 - vanchip
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 07 - vanchip
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -93,20 +95,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 09 - vanchip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+  servername: ''
 - name: 🇹🇭 TH 10 - vanchip
   type: vmess
   server: 82.110.49.17
@@ -117,7 +117,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 11 - vanchip
   type: vmess
   server: 82.110.49.17
@@ -131,40 +131,16 @@ proxies:
   servername: ''
 - name: 🇹🇭 TH 12 - vanchip
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 13 - vanchip
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 14 - vanchip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 15 - vanchip
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -193,8 +169,6 @@ proxy-groups:
   - 🇹🇭 TH 11 - vanchip
   - 🇹🇭 TH 12 - vanchip
   - 🇹🇭 TH 13 - vanchip
-  - 🇹🇭 TH 14 - vanchip
-  - 🇹🇭 TH 15 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -213,7 +187,5 @@ proxy-groups:
   - 🇹🇭 TH 11 - vanchip
   - 🇹🇭 TH 12 - vanchip
   - 🇹🇭 TH 13 - vanchip
-  - 🇹🇭 TH 14 - vanchip
-  - 🇹🇭 TH 15 - vanchip
 rules:
 - MATCH,PROXIES
