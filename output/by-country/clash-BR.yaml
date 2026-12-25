@@ -5,13 +5,133 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - vanchip
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 02 - vanchip
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 03 - vanchip
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 04 - vanchip
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 05 - vanchip
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 06 - vanchip
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 07 - vanchip
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 08 - vanchip
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 09 - vanchip
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 10 - vanchip
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 11 - vanchip
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 12 - vanchip
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 13 - vanchip
   type: ss
   server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 02 - vanchip
+- name: 🇧🇷 BR 14 - vanchip
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -22,14 +142,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 03 - vanchip
-  type: ss
-  server: 103.14.27.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 04 - vanchip
+- name: 🇧🇷 BR 15 - vanchip
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -45,6 +158,17 @@ proxy-groups:
   - 🇧🇷 BR 02 - vanchip
   - 🇧🇷 BR 03 - vanchip
   - 🇧🇷 BR 04 - vanchip
+  - 🇧🇷 BR 05 - vanchip
+  - 🇧🇷 BR 06 - vanchip
+  - 🇧🇷 BR 07 - vanchip
+  - 🇧🇷 BR 08 - vanchip
+  - 🇧🇷 BR 09 - vanchip
+  - 🇧🇷 BR 10 - vanchip
+  - 🇧🇷 BR 11 - vanchip
+  - 🇧🇷 BR 12 - vanchip
+  - 🇧🇷 BR 13 - vanchip
+  - 🇧🇷 BR 14 - vanchip
+  - 🇧🇷 BR 15 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +178,16 @@ proxy-groups:
   - 🇧🇷 BR 02 - vanchip
   - 🇧🇷 BR 03 - vanchip
   - 🇧🇷 BR 04 - vanchip
+  - 🇧🇷 BR 05 - vanchip
+  - 🇧🇷 BR 06 - vanchip
+  - 🇧🇷 BR 07 - vanchip
+  - 🇧🇷 BR 08 - vanchip
+  - 🇧🇷 BR 09 - vanchip
+  - 🇧🇷 BR 10 - vanchip
+  - 🇧🇷 BR 11 - vanchip
+  - 🇧🇷 BR 12 - vanchip
+  - 🇧🇷 BR 13 - vanchip
+  - 🇧🇷 BR 14 - vanchip
+  - 🇧🇷 BR 15 - vanchip
 rules:
 - MATCH,PROXIES

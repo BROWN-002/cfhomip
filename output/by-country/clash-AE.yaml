@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - vanchip
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇦🇪 阿联酋 (UAE) 02 - vanchip
   type: vless
   server: 84.235.244.108
   port: 22573
@@ -28,14 +17,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 03 - vanchip
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 04 - vanchip
+- name: 🇦🇪 阿联酋 (UAE) 02 - vanchip
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -48,119 +30,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 05 - vanchip
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇦🇪 阿联酋 (UAE) 06 - vanchip
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇦🇪 阿联酋 (UAE) 07 - vanchip
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 08 - vanchip
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 09 - vanchip
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇦🇪 阿联酋 (UAE) 10 - vanchip
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇦🇪 阿联酋 (UAE) 11 - vanchip
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇦🇪 阿联酋 (UAE) 12 - vanchip
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 13 - vanchip
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 14 - vanchip
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇦🇪 阿联酋 (UAE) 15 - vanchip
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
 proxy-groups:
 - name: PROXIES
   type: select
@@ -168,19 +37,6 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - vanchip
   - 🇦🇪 阿联酋 (UAE) 02 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 03 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 04 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 05 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 06 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 07 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 08 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 09 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 10 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 11 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 12 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 13 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 14 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 15 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -188,18 +44,5 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - vanchip
   - 🇦🇪 阿联酋 (UAE) 02 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 03 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 04 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 05 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 06 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 07 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 08 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 09 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 10 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 11 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 12 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 13 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 14 - vanchip
-  - 🇦🇪 阿联酋 (UAE) 15 - vanchip
 rules:
 - MATCH,PROXIES
