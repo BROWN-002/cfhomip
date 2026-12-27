@@ -5,15 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - vanchip
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 02 - vanchip
   type: vmess
-  server: 151.244.213.42
+  server: 151.244.213.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,11 +14,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 02 - vanchip
+  type: vless
+  server: 43.174.195.1
+  port: 443
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kv.074167.xyz
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kv.074167.xyz
 - name: 🇧🇷 BR 03 - vanchip
   type: vmess
-  server: 151.244.213.24
-  port: 11371
+  server: 151.244.213.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -34,24 +41,35 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇷 BR 04 - vanchip
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 05 - vanchip
   type: vmess
-  server: 151.244.213.26
-  port: 1270
+  server: 151.244.213.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.26
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 05 - vanchip
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇷 BR 06 - vanchip
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 07 - vanchip
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -62,7 +80,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.42
-- name: 🇧🇷 BR 07 - vanchip
+- name: 🇧🇷 BR 08 - vanchip
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 09 - vanchip
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -73,7 +98,98 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 08 - vanchip
+- name: 🇧🇷 BR 10 - vanchip
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇷 BR 11 - vanchip
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 12 - vanchip
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 13 - vanchip
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 14 - vanchip
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 15 - vanchip
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 16 - vanchip
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 17 - vanchip
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 18 - vanchip
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 19 - vanchip
   type: vmess
   server: 151.244.213.62
   port: 1270
@@ -83,22 +199,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 09 - vanchip
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 10 - vanchip
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 11 - vanchip
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 20 - vanchip
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -109,83 +211,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.42
-- name: 🇧🇷 BR 12 - vanchip
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 13 - vanchip
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 14 - vanchip
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 15 - vanchip
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 16 - vanchip
-  type: vmess
-  server: 151.245.115.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.115.8
-- name: 🇧🇷 BR 17 - vanchip
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 18 - vanchip
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 19 - vanchip
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 20 - vanchip
+- name: 🇧🇷 BR 21 - vanchip
   type: vmess
   server: 151.244.213.62
   port: 1270
@@ -196,16 +222,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.62
-- name: 🇧🇷 BR 21 - vanchip
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇧🇷 BR 22 - vanchip
   type: vmess
-  server: 151.244.213.53
+  server: 151.244.213.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -216,28 +235,6 @@ proxies:
   servername: ''
 - name: 🇧🇷 BR 23 - vanchip
   type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 24 - vanchip
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 25 - vanchip
-  type: vmess
   server: 151.244.213.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -247,79 +244,49 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.60
+- name: 🇧🇷 BR 24 - vanchip
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 25 - vanchip
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇷 BR 26 - vanchip
   type: vmess
-  server: 151.244.213.51
-  port: 11371
+  server: 103.14.27.207
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇷 BR 27 - vanchip
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 28 - vanchip
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 29 - vanchip
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 30 - vanchip
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 31 - vanchip
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇧🇷 BR 32 - vanchip
   type: ss
   server: 103.14.27.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇷 BR 28 - vanchip
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -353,10 +320,6 @@ proxy-groups:
   - 🇧🇷 BR 26 - vanchip
   - 🇧🇷 BR 27 - vanchip
   - 🇧🇷 BR 28 - vanchip
-  - 🇧🇷 BR 29 - vanchip
-  - 🇧🇷 BR 30 - vanchip
-  - 🇧🇷 BR 31 - vanchip
-  - 🇧🇷 BR 32 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -390,9 +353,5 @@ proxy-groups:
   - 🇧🇷 BR 26 - vanchip
   - 🇧🇷 BR 27 - vanchip
   - 🇧🇷 BR 28 - vanchip
-  - 🇧🇷 BR 29 - vanchip
-  - 🇧🇷 BR 30 - vanchip
-  - 🇧🇷 BR 31 - vanchip
-  - 🇧🇷 BR 32 - vanchip
 rules:
 - MATCH,PROXIES
