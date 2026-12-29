@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - vanchip
   type: vmess
-  server: 136.176.200.17
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - vanchip
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,7 +39,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - vanchip
   type: vmess
-  server: 136.176.200.8
+  server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,8 +50,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - vanchip
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,17 +72,6 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - vanchip
   type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - vanchip
-  type: vmess
   server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -92,10 +81,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 09 - vanchip
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - vanchip
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -103,6 +92,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - vanchip
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - vanchip
   type: vmess
   server: 136.176.200.8
@@ -116,7 +116,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - vanchip
   type: vmess
-  server: 136.176.200.17
+  server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -124,11 +124,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - vanchip
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - vanchip
-  type: vmess
-  server: 151.244.14.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 02 - vanchip
   type: vmess
   server: 152.233.3.33
@@ -27,13 +23,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 03 - vanchip
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 04 - vanchip
   type: vmess
   server: 151.244.14.17
   port: 1270
@@ -44,23 +33,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇾 MY 04 - vanchip
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇾 MY 05 - vanchip
   type: vless
-  server: 104.18.42.54
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  server: 104.21.16.1
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-1d56c2b45717
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: newwk1.f1w.de5.net
+  servername: 9uzko2ejud3s.spz4h1ecuyhs.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/1d56c2b45717
     headers:
-      Host: newwk1.f1w.de5.net
+      Host: 9uzko2ejud3s.spz4h1ecuyhs.workers.dev
 - name: 🇲🇾 MY 06 - vanchip
   type: vmess
-  server: 151.244.14.8
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,16 +66,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 07 - vanchip
-  type: vmess
-  server: 151.244.14.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.14.8
 - name: 🇲🇾 MY 08 - vanchip
   type: vmess
   server: 152.233.3.33
@@ -92,12 +84,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 09 - vanchip
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 10 - vanchip
+  type: vmess
+  server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.14.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -112,6 +119,7 @@ proxy-groups:
   - 🇲🇾 MY 07 - vanchip
   - 🇲🇾 MY 08 - vanchip
   - 🇲🇾 MY 09 - vanchip
+  - 🇲🇾 MY 10 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -126,5 +134,6 @@ proxy-groups:
   - 🇲🇾 MY 07 - vanchip
   - 🇲🇾 MY 08 - vanchip
   - 🇲🇾 MY 09 - vanchip
+  - 🇲🇾 MY 10 - vanchip
 rules:
 - MATCH,PROXIES
