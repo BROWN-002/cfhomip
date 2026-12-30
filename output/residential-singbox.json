@@ -7,8 +7,9 @@
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01 (家宽) - vanchip",
-        "🇺🇸 美国 (United States) 02 (家宽) - vanchip",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - vanchip"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - vanchip",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - vanchip",
+        "🇺🇸 美国 (United States) 04 (家宽) - vanchip"
       ]
     },
     {
@@ -16,8 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01 (家宽) - vanchip",
-        "🇺🇸 美国 (United States) 02 (家宽) - vanchip",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - vanchip"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - vanchip",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - vanchip",
+        "🇺🇸 美国 (United States) 04 (家宽) - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
