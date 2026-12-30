@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - vanchip
   type: vless
-  server: 81.2.237.88
+  server: arubcheck2.footballfantasyforum.com
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -14,6 +14,15 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 02 - vanchip
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 03 - vanchip
   type: vmess
   server: 91.146.124.8
   port: 1270
@@ -23,19 +32,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇨🇿 CZ 03 - vanchip
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
+  servername: 91.146.124.8
 - name: 🇨🇿 CZ 04 - vanchip
   type: vless
-  server: arubcheck2.footballfantasyforum.com
+  server: 81.2.237.88
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -59,7 +59,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: ''
 - name: 🇨🇿 CZ 07 - vanchip
   type: vmess
   server: 91.146.124.8
@@ -70,19 +70,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇨🇿 CZ 08 - vanchip
   type: vless
   server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 09 - vanchip
-  type: vless
-  server: 81.2.237.88
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -102,7 +93,6 @@ proxy-groups:
   - 🇨🇿 CZ 06 - vanchip
   - 🇨🇿 CZ 07 - vanchip
   - 🇨🇿 CZ 08 - vanchip
-  - 🇨🇿 CZ 09 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -116,6 +106,5 @@ proxy-groups:
   - 🇨🇿 CZ 06 - vanchip
   - 🇨🇿 CZ 07 - vanchip
   - 🇨🇿 CZ 08 - vanchip
-  - 🇨🇿 CZ 09 - vanchip
 rules:
 - MATCH,PROXIES
