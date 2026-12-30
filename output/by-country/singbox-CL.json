@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇨🇱 CL 01 - vanchip",
-        "🇨🇱 CL 02 - vanchip"
+        "🇨🇱 CL 02 - vanchip",
+        "🇨🇱 CL 03 - vanchip",
+        "🇨🇱 CL 04 - vanchip"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇱 CL 01 - vanchip",
-        "🇨🇱 CL 02 - vanchip"
+        "🇨🇱 CL 02 - vanchip",
+        "🇨🇱 CL 03 - vanchip",
+        "🇨🇱 CL 04 - vanchip"
       ],
       "url": "https://www.google.com/generate_204"
     },
