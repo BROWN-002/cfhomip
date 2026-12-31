@@ -14,8 +14,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.6
+  servername: None
 - name: 🇲🇽 MX 02 - vanchip
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 03 - vanchip
+  type: vmess
+  server: 151.242.20.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 04 - vanchip
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -26,29 +48,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇲🇽 MX 03 - vanchip
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.24
-- name: 🇲🇽 MX 04 - vanchip
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.35
 - name: 🇲🇽 MX 05 - vanchip
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 06 - vanchip
   type: vmess
   server: 151.242.20.26
   port: 1270
@@ -59,17 +66,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 06 - vanchip
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.33
 - name: 🇲🇽 MX 07 - vanchip
   type: ss
   server: 151.242.20.9
@@ -99,68 +95,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 10 - vanchip
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.15
-- name: 🇲🇽 MX 11 - vanchip
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.17
-- name: 🇲🇽 MX 12 - vanchip
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 13 - vanchip
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 14 - vanchip
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 15 - vanchip
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -175,12 +109,6 @@ proxy-groups:
   - 🇲🇽 MX 07 - vanchip
   - 🇲🇽 MX 08 - vanchip
   - 🇲🇽 MX 09 - vanchip
-  - 🇲🇽 MX 10 - vanchip
-  - 🇲🇽 MX 11 - vanchip
-  - 🇲🇽 MX 12 - vanchip
-  - 🇲🇽 MX 13 - vanchip
-  - 🇲🇽 MX 14 - vanchip
-  - 🇲🇽 MX 15 - vanchip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -195,11 +123,5 @@ proxy-groups:
   - 🇲🇽 MX 07 - vanchip
   - 🇲🇽 MX 08 - vanchip
   - 🇲🇽 MX 09 - vanchip
-  - 🇲🇽 MX 10 - vanchip
-  - 🇲🇽 MX 11 - vanchip
-  - 🇲🇽 MX 12 - vanchip
-  - 🇲🇽 MX 13 - vanchip
-  - 🇲🇽 MX 14 - vanchip
-  - 🇲🇽 MX 15 - vanchip
 rules:
 - MATCH,PROXIES
